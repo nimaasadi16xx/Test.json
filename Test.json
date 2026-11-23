@@ -92,5 +92,11 @@
         "expirydate": "2027-07-08",
         "type": "private",
         "device_id": "026b24a0de5e5749"
+    },
+    {
+        "key": "SDR",
+        "expirydate": "2027-09-09",
+        "type": "private",
+        "device_id": "d871a61ebc8d438a"
     }
 ]
