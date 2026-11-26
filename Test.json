@@ -98,5 +98,11 @@
         "expirydate": "2027-09-09",
         "type": "private",
         "device_id": "d871a61ebc8d438a"
+    },
+    {
+        "key": "SDO",
+        "expirydate": "2027-08-09",
+        "type": "private",
+        "device_id": "959f3d0b0dc8614c"
     }
 ]
