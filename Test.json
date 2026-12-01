@@ -110,5 +110,11 @@
         "expirydate": "2027-09-06",
         "type": "private",
         "device_id": "d432b5fe43ccf4bd"
+    },
+    {
+        "key": "STY",
+        "expirydate": "2027-06-09",
+        "type": "private",
+        "device_id": "64841c0147503889"
     }
 ]
