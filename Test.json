@@ -116,5 +116,11 @@
         "expirydate": "2027-06-09",
         "type": "private",
         "device_id": "64841c0147503889"
+    },
+    {
+        "key": "SWE",
+        "expirydate": "2027-09-09",
+        "type": "private",
+        "device_id": "4609348ca22b6af1"
     }
 ]
