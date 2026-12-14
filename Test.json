@@ -122,5 +122,11 @@
         "expirydate": "2027-09-09",
         "type": "private",
         "device_id": "4609348ca22b6af1"
+    },
+    {
+        "key": "SAEu",
+        "expirydate": "2027-09-08",
+        "type": "private",
+        "device_id": "7642dd440c8dc2fe"
     }
 ]
