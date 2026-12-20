@@ -170,5 +170,11 @@
         "expirydate": "2027-08-04",
         "type": "private",
         "device_id": "33dcc57788288521"
+    },
+    {
+        "key": "VG",
+        "expirydate": "2027-05-05",
+        "type": "private",
+        "device_id": "9c8bba504cdba3b8"
     }
 ]
