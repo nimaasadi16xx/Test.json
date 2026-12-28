@@ -188,5 +188,11 @@
         "expirydate": "2027-09-08",
         "type": "private",
         "device_id": "6ab0877d1ce1b901"
+    },
+    {
+        "key": "CBQ",
+        "expirydate": "2027-09-08",
+        "type": "private",
+        "device_id": "5742cca46986f237"
     }
 ]
