@@ -194,5 +194,11 @@
         "expirydate": "2027-09-08",
         "type": "private",
         "device_id": "5742cca46986f237"
+    },
+    {
+        "key": "CB",
+        "expirydate": "2027-09-08",
+        "type": "private",
+        "device_id": "5742cca46986f237"
     }
 ]
